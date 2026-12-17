@@ -2,8 +2,8 @@ main:
 
   - title: "In-Distribution Forcing for Long Video Generation at Test Time"
     authors: "Jeongwoo Shin*, <strong>Youngyoon Choi*</strong>, Sangwoo Jo, Hyunmog Kim, Sungjoon Choi, Joonseok Lee, Jaewoong Choi, Jaemoo Choi"
-    conference_short: "Preprint"
-    conference: "arXiv, 2026"
+    conference_short: "ICLR 2027"
+    conference: "International Conference on Learning Representations <strong>(ICLR)</strong>, 2027"
     image: ./assets/img/pub_idforcing.png  
     video: ./assets/video/idforcing.mp4
     pdf: https://arxiv.org/pdf/2610.03120
@@ -12,8 +12,8 @@ main:
 
   - title: "Diverse Motion Customization via Control-based Dynamic Optimization"
     authors: "<strong>Youngyoon Choi*</strong>, Kihyun Kim*, Jeongwoo Shin, Joonseok Lee"
-    conference_short: "Preprint"
-    conference: "arXiv, 2026"
+    conference_short: "ICLR 2027"
+    conference: "International Conference on Learning Representations <strong>(ICLR)</strong>, 2027"
     image: ./assets/img/pub_motion.png
     video: ./assets/video/cmc.mp4  
     fit: contain
@@ -43,8 +43,8 @@ main:
 
   - title: "GaussianVideo: Efficient Video Representation and Compression by Gaussian Splatting"
     authors: "Inseo Lee, <strong>Youngyoon Choi</strong>, Joonseok Lee"
-    conference_short: "CVPR Workshop 2025"
-    conference: "CVPR Workshop on Perception Beyond the Visible Spectrum <strong>(CVPRW)</strong>, 2025"
+    conference_short: "CVPRW 2025"
+    conference: "IEEE Conference Computer Vision and Pattern Recognition Workshop <strong>(CVPRW)</strong>, 2025"
     image: ./assets/img/pub_gaussianvideo.png
     pdf: https://openaccess.thecvf.com/content/CVPR2025W/PBVS/papers/Lee_GaussianVideo_Efficient_Video_Representation_and_Compression_by_Gaussian_Splatting_CVPRW_2025_paper.pdf
     # code: 
