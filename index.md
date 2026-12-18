@@ -8,10 +8,10 @@ I am a M.S. student in the [Graduate School of Data Science](https://gsds.snu.ac
 
 My research focuses on **generative modeling**, particularly video diffusion and flow models. Recently, I have worked on long video generation, identifying why autoregressive video models drift beyond their training horizon and proposing a training-free method that extends short-horizon models to minute-scale generation. My long-term goal is to leverage the rich representations learned by generative models to build persistent world models that enable interactive, world-consistent, and long-horizon generation.
 
-<!-- ## News
+## News
 
-- **[2025]** Paper accepted at CVPR Workshop 2025.
-- **[2024]** Started M.S. at SNU GSDS, VIP Lab. -->
+- **[Dec 2026]** 2 papers are accepted to ICLR 2027.
+<!-- - **[2024]** Started M.S. at SNU GSDS, VIP Lab. -->
 
 
 {% include_relative _includes/publications.md %}
