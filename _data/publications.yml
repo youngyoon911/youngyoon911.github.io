@@ -16,7 +16,6 @@ main:
     conference: "International Conference on Learning Representations <strong>(ICLR)</strong>, 2027"
     image: ./assets/img/pub_motion.png
     video: ./assets/video/preview.mp4  
-    fit: contain
     pdf: https://arxiv.org/pdf/2610.07911
     # code: https://github.com/youngyoon911/motion-customization
     # page: https://yourprojectpage.github.io
