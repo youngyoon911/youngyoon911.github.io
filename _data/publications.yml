@@ -24,8 +24,9 @@ main:
     authors: "Yunjeong Choi*, Hyunjin Lee*, <strong>Youngyoon Choi</strong>, Eunyi Lyou, Yoori Oh, Joonseok Lee"
     conference_short: "AAAI 2027"
     conference: "AAAI Conference on Artificial Intelligence <strong>(AAAI)</strong>, 2027"
+    badge: '<span style="display:inline-flex;align-items:center;gap:4px;background-color:#FDF3D7;color:#92660B;font-size:0.8em;font-weight:600;padding:1px 8px;border-radius:999px;">★ Oral</span>'
     image: ./assets/img/pub_trajectory.png
-    # pdf: 
+    pdf: http://www.joonseok.net/papers/aaai27.pdf
     # code: 
     # page: 
     # notes: "Keywords: Referring Video Object Segmentation, Point Trajectory, Motion"
