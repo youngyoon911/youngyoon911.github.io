@@ -17,8 +17,8 @@ main:
     image: ./assets/img/pub_motion.png
     video: ./assets/video/preview.mp4  
     pdf: https://arxiv.org/pdf/2610.07911
-    # code: https://github.com/youngyoon911/motion-customization
-    # page: https://yourprojectpage.github.io
+    code: https://github.com/kimlemon1/CMC
+    page: https://control-based-mc.github.io/
 
   - title: "Trajectory-guided Referred Motion Segmentation"
     authors: "Yunjeong Choi*, Hyunjin Lee*, <strong>Youngyoon Choi</strong>, Eunyi Lyou, Yoori Oh, Joonseok Lee"
